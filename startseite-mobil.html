@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>waffelteig.de · Designvorschlag · Startseite Mobil</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff}
+a{color:#24160C;text-decoration:none}a:hover{text-decoration:underline}
+</style>
+<style>body{margin:0;background:#EDEAE7}#root>div{box-shadow:0 0 40px rgba(42,27,16,.08)}</style>
+</head>
+<body>
+<div id="root"></div>
+<template id="tpl">
+<div style="width: 100%; max-width: 390px; margin: 0 auto; display: flex; flex-direction: column; font-family: Montserrat, system-ui, sans-serif; color: #24160C; background: #ffffff; overflow: hidden; font-variant-numeric: tabular-nums">
+
+<div style="background: #2A1B10; color: #fff; font-size: 12px; font-weight: 600; padding: 8px 16px; text-align: center">Lieferung in 2 bis 3 Tagen · 0201 85974610</div>
+<header style="background: #fff; border-bottom: 1px solid #ECE7E3; padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 6px">
+<button aria-label="Menü" style="width: 44px; height: 44px; border: none; background: transparent; padding: 0; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#24160C" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<img src="assets/logo.png" alt="Best Back Logo" style="height: 44px; width: auto; display: block">
+<div style="flex: 1"></div>
+<div style="display: flex; background: #F5F3F1; border-radius: 999px; padding: 3px">
+<button onClick="{{ setBrutto }}" style="{{ bruttoStyle }}">Brutto</button>
+<button onClick="{{ setNetto }}" style="{{ nettoStyle }}">Netto</button>
+</div>
+<a href="#" aria-label="Anmelden" style="width: 40px; height: 44px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#24160C" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg></a>
+<a href="#" aria-label="Warenkorb" style="width: 44px; height: 44px; background: #2A1B10; border-radius: 999px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true"><path d="M3 4h2l2.4 11h11l2-8H6.2"></path><circle cx="9" cy="20" r="1.4"></circle><circle cx="18" cy="20" r="1.4"></circle></svg></a>
+</div>
+<label style="display: flex; align-items: center; gap: 8px; background: #F5F3F1; border-radius: 999px; padding: 0 16px; height: 44px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5E4B3E" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input type="search" placeholder="Backmischung suchen" aria-label="Suche" style="border: none; outline: none; flex: 1; font: 500 14px Montserrat, sans-serif; background: transparent"></label>
+</header>
+
+<section style="padding: 26px 16px 24px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 13px; color: #5E4B3E"><span style="color: #E2A300">★★★★★</span> 84 Bewertungen bei Trusted Shops</span>
+<h1 style="margin: 0; font-size: 34px; line-height: 1.06; font-weight: 900; letter-spacing: -1.1px">Backmischungen für <span style="color: #2A1B10">Waffelteig, Churros, Crêpes</span> und mehr</h1>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #5E4B3E">Ihr Großhandel für Backmischungen: einfache und kostensparende Lösungen. Sie fügen lediglich Wasser hinzu.</p>
+<div style="display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); grid-template-rows: 120px 120px; gap: 8px">
+<img src="assets/ppl_team.jpg" alt="Lächelndes Café-Team" style="grid-row: span 2; width: 100%; height: 100%; object-fit: cover; border-radius: 16px">
+<img src="assets/premium-waffeln.jpg" alt="Waffeln" style="width: 100%; height: 100%; object-fit: cover; border-radius: 16px">
+<img src="assets/churros.jpg" alt="Churros" style="width: 100%; height: 100%; object-fit: cover; border-radius: 16px">
+</div>
+<a href="#" style="background: #2A1B10; color: #fff; padding: 16px; border-radius: 999px; font-weight: 700; text-align: center">Jetzt kaufen</a>
+<a href="#" style="border: 1.5px solid #24160C; padding: 15px; border-radius: 999px; font-weight: 700; text-align: center">Persönliches Angebot anfordern</a>
+</section>
+
+<section style="margin: 0 16px; border-top: 1px solid #ECE7E3; border-bottom: 1px solid #ECE7E3; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr))">
+<div style="padding: 14px 10px 14px 0; border-bottom: 1px solid #ECE7E3"><strong style="display: block; font-size: 13px">Nur Wasser hinzufügen</strong><span style="font-size: 12px; color: #5E4B3E">ohne Frischei</span></div>
+<div style="padding: 14px 0 14px 12px; border-left: 1px solid #ECE7E3; border-bottom: 1px solid #ECE7E3"><strong style="display: block; font-size: 13px">1-kg-Beutel</strong><span style="font-size: 12px; color: #5E4B3E">hygienisch portioniert</span></div>
+<div style="padding: 14px 10px 14px 0"><strong style="display: block; font-size: 13px">12 Monate haltbar</strong><span style="font-size: 12px; color: #5E4B3E">kühl und trocken</span></div>
+<div style="padding: 14px 0 14px 12px; border-left: 1px solid #ECE7E3"><strong style="display: block; font-size: 13px">2 bis 3 Tage</strong><span style="font-size: 12px; color: #5E4B3E">Lieferzeit</span></div>
+</section>
+
+<section style="padding: 32px 16px 28px">
+<h2 style="margin: 0 0 4px; font-size: 26px; font-weight: 900; letter-spacing: -0.6px">Immer leckere Ergebnisse</h2>
+<p style="margin: 0 0 14px; font-size: 13px; color: #5E4B3E">Menge wählen, Staffelpreis sehen. 1 VE = 5 kg.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px"><sc-for list="{{ filters }}" as="f" hint-placeholder-count="5"><button onClick="{{ f.pick }}" style="{{ f.style }}">{{ f.label }}</button></sc-for></div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{ products }}" as="p" hint-placeholder-count="6">
+<div style="border: 1px solid #ECE7E3; border-radius: 16px; padding: 10px; display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 12px">
+<a href="produktseite-mobil.html"><sc-if value="{{ p.im.bbubble_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/bubble.jpg" alt="{{ p.name }}" style="width: 96px; height: 100%; min-height: 110px; object-fit: cover; border-radius: 10px; display: block"></sc-if><sc-if value="{{ p.im.bpackshot_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/packshot.jpg" alt="{{ p.name }}" style="width: 96px; height: 100%; min-height: 110px; object-fit: cover; border-radius: 10px; display: block"></sc-if><sc-if value="{{ p.im.bcrepes_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/crepes.jpg" alt="{{ p.name }}" style="width: 96px; height: 100%; min-height: 110px; object-fit: cover; border-radius: 10px; display: block"></sc-if><sc-if value="{{ p.im.bvegan_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/vegan.jpg" alt="{{ p.name }}" style="width: 96px; height: 100%; min-height: 110px; object-fit: cover; border-radius: 10px; display: block"></sc-if><sc-if value="{{ p.im.bchurros_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/churros.jpg" alt="{{ p.name }}" style="width: 96px; height: 100%; min-height: 110px; object-fit: cover; border-radius: 10px; display: block"></sc-if><sc-if value="{{ p.im.bpancakes_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/pancakes.jpg" alt="{{ p.name }}" style="width: 96px; height: 100%; min-height: 110px; object-fit: cover; border-radius: 10px; display: block"></sc-if></a>
+<div style="display: flex; flex-direction: column; gap: 5px; min-width: 0">
+<a href="produktseite-mobil.html"><strong style="font-size: 14px; line-height: 1.25">{{ p.name }}</strong></a>
+<div style="display: flex; align-items: baseline; gap: 6px"><span style="font-size: 18px; font-weight: 800">{{ p.unit }}</span><span style="font-size: 11px; color: #5E4B3E">/ VE</span></div>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 3px"><sc-for list="{{ p.bars }}" as="b" hint-placeholder-count="6"><span style="{{ b }}"></span></sc-for></div>
+<span style="{{ p.hintStyle }}">{{ p.hint }}</span>
+<div style="display: flex; gap: 6px">
+<div style="display: flex; align-items: center; border: 1px solid #ECE7E3; border-radius: 999px"><button onClick="{{ p.dec }}" aria-label="Weniger" style="width: 34px; height: 44px; border: none; background: transparent; font-size: 17px; color: #24160C">−</button><span style="min-width: 16px; text-align: center; font-weight: 800; font-size: 14px">{{ p.qty }}</span><button onClick="{{ p.inc }}" aria-label="Mehr" style="width: 34px; height: 44px; border: none; background: transparent; font-size: 17px; color: #24160C">+</button></div>
+<button style="flex: 1; border: none; border-radius: 999px; background: #2A1B10; color: #fff; font: 700 13px Montserrat, sans-serif">In den Korb</button>
+</div>
+</div>
+</div>
+</sc-for>
+</div>
+<p style="margin: 12px 0 0; font-size: 11px; color: #5E4B3E">{{ vatLong }}</p>
+<a href="#" style="display: block; margin-top: 14px; text-align: center; padding: 14px; border-radius: 999px; border: 1.5px solid #24160C; font-weight: 700">Alle 12 Backmischungen</a>
+</section>
+
+<section style="background: #2A1B10; color: #fff; padding: 28px 16px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 24px; font-weight: 900; color: #fff; letter-spacing: -0.4px">Mengenrabatt auf jede Sorte</h2>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px">
+<sc-for list="{{ tiers }}" as="t" hint-placeholder-count="6"><div style="background: #fff; color: #24160C; border-radius: 12px; padding: 10px 6px; text-align: center"><span style="display: block; font-size: 11px; color: #5E4B3E; font-weight: 600">ab {{ t.qty }} VE</span><strong style="font-size: 18px; color: #2A1B10">{{ t.off }}</strong></div></sc-for>
+</div>
+<span style="font-size: 13px; color: #D9D3CE">Automatisch im Warenkorb, ohne Gutscheincode.</span>
+</section>
+
+<section style="padding: 32px 16px; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 900; letter-spacing: -0.6px">Wir garantieren Ihnen</h2>
+<img src="assets/ppl_chef.jpg" alt="Lachender Koch" style="width: 100%; height: 220px; object-fit: cover; border-radius: 16px">
+<div><span style="display: block; width: 28px; height: 4px; border-radius: 2px; background: #2A1B10; margin-bottom: 10px"></span><strong style="display: block; font-size: 16px">Qualität und Geschmack</strong><span style="font-size: 14px; color: #5E4B3E; line-height: 1.5">dank bewährter, individueller Rezeptur und Premium-Zutaten.</span></div>
+<div><span style="display: block; width: 28px; height: 4px; border-radius: 2px; background: #2A1B10; margin-bottom: 10px"></span><strong style="display: block; font-size: 16px">Einfache Zubereitung</strong><span style="font-size: 14px; color: #5E4B3E; line-height: 1.5">Sie fügen lediglich Wasser hinzu.</span></div>
+<div><span style="display: block; width: 28px; height: 4px; border-radius: 2px; background: #2A1B10; margin-bottom: 10px"></span><strong style="display: block; font-size: 16px">Schnelle Lieferung</strong><span style="font-size: 14px; color: #5E4B3E; line-height: 1.5">dank großer Lagerbestände und direktem Versand.</span></div>
+<div><span style="display: block; width: 28px; height: 4px; border-radius: 2px; background: #2A1B10; margin-bottom: 10px"></span><strong style="display: block; font-size: 16px">Effizienz und Kostenersparnis</strong><span style="font-size: 14px; color: #5E4B3E; line-height: 1.5">durch Großverpackungen und weniger Zeitaufwand.</span></div>
+<div style="display: flex; align-items: center; gap: 16px; padding-top: 16px; border-top: 1px solid #ECE7E3"><img src="assets/onlineshop.webp" alt="German Onlineshop Award 2026" style="width: 72px; height: 72px; object-fit: contain; display: block"><img src="assets/servicechampion.webp" alt="Service Champion DISQ Trust" style="width: 72px; height: 72px; object-fit: contain; display: block"><img src="assets/digitalevolution.webp" alt="Digitalevolution Award Winner 2026" style="width: 72px; height: 72px; object-fit: contain; display: block"></div>
+</section>
+
+<section style="background: #F7F5F3; padding: 28px 16px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0 0 6px; font-size: 22px; font-weight: 900; letter-spacing: -0.4px; line-height: 1.2">Backmischungen für Ihre Branche</h2>
+<a href="#" style="display: flex; align-items: center; gap: 12px; background: #fff; border-radius: 14px; padding: 10px"><img src="assets/donuts.jpg" alt="" style="width: 56px; height: 56px; object-fit: cover; border-radius: 10px"><strong style="font-size: 15px; flex: 1">Freizeitparks &amp; Schausteller</strong><span aria-hidden="true" style="color: #2A1B10">›</span></a>
+<a href="#" style="display: flex; align-items: center; gap: 12px; background: #fff; border-radius: 14px; padding: 10px"><img src="assets/pancakes.jpg" alt="" style="width: 56px; height: 56px; object-fit: cover; border-radius: 10px"><strong style="font-size: 15px; flex: 1">Großküchen &amp; Catering</strong><span aria-hidden="true" style="color: #2A1B10">›</span></a>
+<a href="#" style="display: flex; align-items: center; gap: 12px; background: #fff; border-radius: 14px; padding: 10px"><img src="assets/crepes.jpg" alt="" style="width: 56px; height: 56px; object-fit: cover; border-radius: 10px"><strong style="font-size: 15px; flex: 1">Cafés &amp; Eisdielen</strong><span aria-hidden="true" style="color: #2A1B10">›</span></a>
+</section>
+
+<section style="padding: 32px 16px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 24px; font-weight: 900; letter-spacing: -0.5px; line-height: 1.15">Fragen? Einfach anrufen oder schreiben.</h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #5E4B3E">Mengen, Geräte, Rezepte oder eine Probe: Wir sind rund um die Uhr erreichbar.</p>
+<a href="tel:020185974610" style="font-weight: 800; font-size: 20px; color: #2A1B10">0201 85974610</a>
+<form style="background: #F5F3F1; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600">Name und Firma<input type="text" style="height: 46px; border: 1px solid #E2DCD7; border-radius: 12px; padding: 0 12px; font: 500 14px Montserrat, sans-serif; background: #fff"></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600">E-Mail<input type="email" style="height: 46px; border: 1px solid #E2DCD7; border-radius: 12px; padding: 0 12px; font: 500 14px Montserrat, sans-serif; background: #fff"></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600">Ihre Nachricht<textarea rows="3" style="border: 1px solid #E2DCD7; border-radius: 12px; padding: 10px 12px; font: 500 14px Montserrat, sans-serif; resize: none; background: #fff"></textarea></label>
+<button type="button" style="height: 50px; border: none; border-radius: 999px; background: #2A1B10; color: #fff; font: 700 15px Montserrat, sans-serif">Anfrage senden</button>
+</form>
+</section>
+
+<section style="padding: 0 16px 32px; display: flex; flex-direction: column; gap: 12px">
+<img src="assets/ppl_waffle.jpg" alt="Frau hält frische Waffeln" style="width: 100%; height: 220px; object-fit: cover; object-position: 50% 30%; border-radius: 16px">
+<h2 style="margin: 4px 0 0; font-size: 24px; font-weight: 900; letter-spacing: -0.5px; line-height: 1.15">Aus dem Herzen des Ruhrgebiets in Ihre Küche</h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #5E4B3E">Unser Motto: einfach, schnell &amp; vielfältig. Ihre Bestellung packen die Franz Sales Werkstätten, jeder Einkauf fördert die Teilhabe von Menschen mit Behinderung am Arbeitsleben.</p>
+</section>
+
+<section style="border-top: 1px solid #ECE7E3; padding: 24px 16px 32px">
+<h2 style="margin: 0 0 8px; font-size: 22px; font-weight: 900">Fragen zu unseren Backmischungen</h2>
+<a href="#" style="display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #ECE7E3; font-weight: 700; font-size: 14px">Allgemeine Fragen<span aria-hidden="true" style="color: #2A1B10">+</span></a>
+<a href="#" style="display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #ECE7E3; font-weight: 700; font-size: 14px">Für Gastronomie und Restaurants<span aria-hidden="true" style="color: #2A1B10">+</span></a>
+<a href="#" style="display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #ECE7E3; font-weight: 700; font-size: 14px">Fragen zu Preisen<span aria-hidden="true" style="color: #2A1B10">+</span></a>
+</section>
+
+<section style="margin: 0 16px 32px; background: #F5F3F1; border-radius: 18px; padding: 22px 18px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 900; letter-spacing: -0.4px; line-height: 1.2">5 € Gutschein für Ihre nächste Bestellung</h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #5E4B3E">Newsletter mit neuen Mischungen, Angeboten mit kurzem MHD und Rezeptideen. Abmelden geht jederzeit.</p>
+<input type="email" placeholder="Ihre E-Mail-Adresse" aria-label="E-Mail-Adresse" style="height: 48px; border: 1px solid #E2DCD7; border-radius: 999px; padding: 0 18px; font: 500 14px Montserrat, sans-serif; background: #fff">
+<button type="button" style="height: 48px; border: none; border-radius: 999px; background: #2A1B10; color: #fff; font: 700 15px Montserrat, sans-serif">Gutschein sichern</button>
+</section>
+
+<footer style="margin-top: auto; background: #F7F5F3; border-top: 1px solid #ECE7E3; padding: 24px 20px; font-size: 13px; line-height: 1.8; color: #5E4B3E"><img src="assets/logo.png" alt="Best Back" style="height: 44px; width: auto; display: block; margin-bottom: 8px">Hinsbecker Löh 10, 45257 Essen<br>info@best-back.com<div style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #ECE7E3">Impressum · Datenschutz · AGB · Widerruf</div></footer>
+
+</div>
+</template>
+<script src="assets/runtime.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { vat: 'brutto', filter: 'alle', q: {} }; }
+  renderVals() {
+    const imk = (u) => { const o = {}; o['b' + u.slice(7).replace(/\W/g, '_')] = true; return o; };
+    const s = this.state, net = s.vat === 'netto';
+    const f = (g) => { const v = net ? g / 1.07 : g; return v.toFixed(2).replace('.', ',') + ' €'; };
+    const r2 = (x) => Math.round(x * 100) / 100;
+    const T = [[1, 1], [2, 0.91], [4, 0.84], [8, 0.75], [16, 0.73], [20, 0.71]];
+    const list = [
+      ['wa', 'Waffeln', 'assets/packshot.jpg', 47.99, 'waffeln'],
+      ['bw', 'Bubblewaffeln', 'assets/bubble.jpg', 47.99, 'waffeln'],
+      ['vw', 'Vegane Waffeln', 'assets/vegan.jpg', 38.99, 'waffeln vegan'],
+      ['cr', 'Crêpes', 'assets/crepes.jpg', 48.59, 'pfanne'],
+      ['pa', 'Pancakes', 'assets/pancakes.jpg', 40.99, 'pfanne'],
+      ['ch', 'Churros', 'assets/churros.jpg', 66.99, 'frittiert']
+    ];
+    const setQ = (id, n) => this.setState({ q: Object.assign({}, s.q, { [id]: Math.max(1, n) }) });
+    const products = list.filter((x) => s.filter === 'alle' || x[4].indexOf(s.filter) > -1).map(([id, n, img, g]) => {
+      const qty = s.q[id] || 1; let ai = 0; T.forEach(([q], i) => { if (qty >= q) ai = i; });
+      const unit = r2(g * T[ai][1]); const nx = T[ai + 1];
+      return { name: n, img: img, im: imk(img), qty, unit: f(unit),
+        bars: T.map((t, i) => 'height: 4px; border-radius: 2px; background: ' + (i <= ai ? '#2A1B10' : '#ECE7E3')),
+        hint: nx ? 'Noch ' + (nx[0] - qty) + ' VE bis −' + Math.round((1 - nx[1]) * 100) + ' %' : 'Bester Staffelpreis',
+        hintStyle: 'font-size: 12px; font-weight: 600; color: ' + (ai > 0 ? '#2A1B10' : '#5E4B3E'),
+        inc: () => setQ(id, qty + 1), dec: () => setQ(id, qty - 1) };
+    });
+    const F = [['alle', 'Alle'], ['waffeln', 'Waffeln'], ['pfanne', 'Pfanne'], ['frittiert', 'Frittiert'], ['vegan', 'vegan']];
+    const filters = F.map(([k, l]) => ({ label: l, pick: () => this.setState({ filter: k }),
+      style: 'border-radius: 999px; padding: 9px 13px; font: 600 13px Montserrat, sans-serif; white-space: nowrap; ' + (s.filter === k ? 'background: #24160C; color: #ffffff; border: 1px solid #24160C' : 'background: #ffffff; color: #24160C; border: 1px solid #ECE7E3') }));
+    const tiers = T.map(([q, k]) => ({ qty: q, off: k === 1 ? '0 %' : '−' + Math.round((1 - k) * 100) + ' %' }));
+    const on = 'border: none; border-radius: 999px; padding: 8px 10px; font: 700 12px Montserrat, sans-serif; background: #ffffff; color: #24160C; box-shadow: 0 1px 3px rgba(36,22,12,0.15)';
+    const off = 'border: none; border-radius: 999px; padding: 8px 10px; font: 600 12px Montserrat, sans-serif; background: transparent; color: #5E4B3E';
+    return {
+      products, filters, tiers,
+      vatLong: net ? 'Nettopreise zzgl. 7 % MwSt. und Versand.' : 'Preise inkl. 7 % MwSt., zzgl. Versand.',
+      bruttoStyle: net ? off : on, nettoStyle: net ? on : off,
+      setBrutto: () => this.setState({ vat: 'brutto' }), setNetto: () => this.setState({ vat: 'netto' })
+    };
+  }
+}
+window.__mount(Component);
+</script>
+</body>
+</html>

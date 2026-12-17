@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>waffelteig.de · Designvorschlag · Produktseite Desktop</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff}
+a{color:#24160C;text-decoration:none}a:hover{text-decoration:underline}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<div id="root"></div>
+<template id="tpl">
+<div style="font-family: Montserrat, system-ui, sans-serif; color: #24160C; background: #ffffff; width: 100%; display: flex; flex-direction: column; font-variant-numeric: tabular-nums">
+
+<div style="background: #2A1B10; color: #ffffff; font-size: 13px; font-weight: 600">
+<div style="max-width: 1320px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 8px 32px; display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap"><span>Nur Wasser hinzufügen · Lieferung in 2 bis 3 Tagen · Mengenrabatt bis −29 %</span><span>Fragen? Einfach anrufen: 0201 85974610</span></div>
+</div>
+<header style="background: #ffffff; border-bottom: 1px solid #ECE7E3">
+<div style="max-width: 1320px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 16px 32px; display: flex; align-items: center; gap: 32px">
+<a href="startseite.html"><img src="assets/logo.png" alt="Best Back Startseite" style="height: 60px; width: auto; display: block"></a>
+<label style="flex: 1; display: flex; align-items: center; gap: 10px; background: #F5F3F1; border-radius: 999px; padding: 0 20px; height: 48px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5E4B3E" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input type="search" placeholder="Backmischung oder Artikelnummer suchen" aria-label="Suche" style="border: none; outline: none; flex: 1; font: 500 15px Montserrat, sans-serif; background: transparent"></label>
+<div style="display: flex; background: #F5F3F1; border-radius: 999px; padding: 4px">
+<button onClick="{{ setBrutto }}" style="{{ bruttoStyle }}">Brutto</button>
+<button onClick="{{ setNetto }}" style="{{ nettoStyle }}">Netto</button>
+</div>
+<a href="#" style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#24160C" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>Anmelden</a>
+<a href="#" aria-label="Warenkorb" style="width: 48px; height: 48px; border-radius: 999px; background: #2A1B10; display: flex; align-items: center; justify-content: center"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true"><path d="M3 4h2l2.4 11h11l2-8H6.2"></path><circle cx="9" cy="20" r="1.4"></circle><circle cx="18" cy="20" r="1.4"></circle></svg></a>
+</div>
+</header>
+
+<div style="max-width: 1320px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 18px 32px 0; font-size: 13px; color: #5E4B3E"><a href="startseite.html">Startseite</a> › <a href="#">Waffeln</a> › Backmischung für Waffeln (5x1kg)</div>
+
+<section style="max-width: 1320px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 20px 32px 72px; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 56px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="background: #F5F3F1; border-radius: 24px; overflow: hidden"><sc-if value="{{ mi.blabel_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/label.jpg" alt="Backmischung für Waffeln" style="{{ mainStyle }}"></sc-if><sc-if value="{{ mi.bppl_waffle_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/ppl_waffle.jpg" alt="Backmischung für Waffeln" style="{{ mainStyle }}"></sc-if><sc-if value="{{ mi.bbubble_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/bubble.jpg" alt="Backmischung für Waffeln" style="{{ mainStyle }}"></sc-if><sc-if value="{{ mi.bpackshot_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/packshot.jpg" alt="Backmischung für Waffeln" style="{{ mainStyle }}"></sc-if><sc-if value="{{ mi.bcrepes_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/crepes.jpg" alt="Backmischung für Waffeln" style="{{ mainStyle }}"></sc-if><sc-if value="{{ mi.bvegan_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/vegan.jpg" alt="Backmischung für Waffeln" style="{{ mainStyle }}"></sc-if><sc-if value="{{ mi.bpremium_waffeln_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/premium-waffeln.jpg" alt="Backmischung für Waffeln" style="{{ mainStyle }}"></sc-if></div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{ thumbs }}" as="t" hint-placeholder-count="4"><button onClick="{{ t.pick }}" aria-label="{{ t.label }}" style="{{ t.style }}"><sc-if value="{{ t.im.blabel_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/label.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; display: block"></sc-if><sc-if value="{{ t.im.bppl_waffle_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/ppl_waffle.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; display: block"></sc-if><sc-if value="{{ t.im.bbubble_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/bubble.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; display: block"></sc-if><sc-if value="{{ t.im.bpackshot_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/packshot.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; display: block"></sc-if><sc-if value="{{ t.im.bcrepes_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/crepes.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; display: block"></sc-if><sc-if value="{{ t.im.bvegan_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/vegan.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; display: block"></sc-if><sc-if value="{{ t.im.bpremium_waffeln_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/premium-waffeln.jpg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; display: block"></sc-if></button></sc-for>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; color: #5E4B3E">Art.-Nr. 000405 · Hergestellt in Deutschland</span>
+<h1 style="margin: 0; font-size: 38px; line-height: 1.08; font-weight: 900; letter-spacing: -1px">Backmischung für Waffeln (5x1kg)</h1>
+<span style="font-size: 14px; color: #5E4B3E"><span style="color: #E2A300">★★★★★</span> 84 Bewertungen bei Trusted Shops</span>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5E4B3E">Nur Wasser hinzugeben: Waffelbackmischung für Belgische Waffeln, Herzwaffeln und mehr, ohne viel Aufwand. Hygienisch und schnell.</p>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; font-size: 13px; font-weight: 600"><span style="background: #F5F3F1; border-radius: 999px; padding: 7px 12px">1 VE = 5 kg</span><span style="background: #F5F3F1; border-radius: 999px; padding: 7px 12px">5 × 1 kg Industriebeutel im Karton</span><span style="background: #F5F3F1; border-radius: 999px; padding: 7px 12px">bis zu 12 Monate haltbar</span></div>
+
+<div style="border: 1px solid #ECE7E3; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><strong style="font-size: 17px">Staffelrabatt</strong><span style="background: #EFEBE8; color: #2A1B10; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 700">{{ stageLabel }}</span></div>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px">
+<sc-for list="{{ tiers }}" as="t" hint-placeholder-count="6">
+<button onClick="{{ t.pick }}" style="display: flex; flex-direction: column; gap: 8px; padding: 0; border: none; background: transparent; cursor: pointer; font-family: Montserrat, sans-serif; text-align: left">
+<span style="display: block; height: 8px; border-radius: 4px; background: #ECE7E3; overflow: hidden"><span style="{{ t.fill }}"></span></span>
+<span style="{{ t.labelStyle }}">{{ t.qtyLabel }}</span>
+<span style="{{ t.offStyle }}">{{ t.off }}</span>
+</button>
+</sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; background: #F7F5F3; border-radius: 14px; padding: 16px">
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; color: #5E4B3E">Ihr Preis pro VE</span><strong style="font-size: 26px">{{ unitPrice }}</strong><sc-if value="{{ hasDiscount }}" hint-placeholder-val="{{ false }}"><span style="font-size: 12px; color: #5E4B3E; text-decoration: line-through">{{ basePrice }}</span></sc-if></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; color: #5E4B3E">Grundpreis</span><strong style="font-size: 26px">{{ kgPrice }}</strong><span style="font-size: 12px; color: #5E4B3E">pro kg</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; color: #5E4B3E">Sie sparen</span><strong style="font-size: 26px; color: #2F7A3E">{{ saving }}</strong><span style="font-size: 12px; color: #5E4B3E">bei {{ qty }} VE</span></div>
+</div>
+<sc-if value="{{ hasNext }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap"><span style="font-size: 14px; line-height: 1.45">Noch <strong>{{ nextMissing }} VE</strong> bis <strong style="color: #2A1B10">{{ nextOffLabel }}</strong>: dann {{ nextUnit }} pro VE</span><button onClick="{{ upgrade }}" style="border: 1.5px solid #2A1B10; background: #ffffff; color: #2A1B10; border-radius: 999px; padding: 10px 16px; font: 700 13px Montserrat, sans-serif; cursor: pointer">Auf {{ nextQty }} VE erhöhen</button></div>
+</sc-if>
+</div>
+
+<div style="display: flex; gap: 10px">
+<div style="display: flex; align-items: center; border: 1px solid #ECE7E3; border-radius: 999px">
+<button onClick="{{ dec }}" aria-label="Menge verringern" style="width: 50px; height: 58px; border: none; background: transparent; font-size: 22px; color: #24160C; cursor: pointer">−</button>
+<span style="min-width: 40px; text-align: center; font-weight: 800; font-size: 18px">{{ qty }} VE</span>
+<button onClick="{{ inc }}" aria-label="Menge erhöhen" style="width: 50px; height: 58px; border: none; background: transparent; font-size: 22px; color: #24160C; cursor: pointer">+</button>
+</div>
+<button style="flex: 1; border: none; border-radius: 999px; background: #2A1B10; color: #fff; font: 700 17px Montserrat, sans-serif; cursor: pointer">In den Warenkorb · {{ total }}</button>
+</div>
+<span style="font-size: 13px; color: #5E4B3E; margin-top: -6px">{{ vatLine }}</span>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; font-size: 13px">
+<div style="background: #F7F5F3; border-radius: 12px; padding: 12px"><strong style="display: block; color: #2F7A3E">234 vorrätig</strong>sofort lieferbar</div>
+<div style="background: #F7F5F3; border-radius: 12px; padding: 12px"><strong style="display: block">2 bis 3 Werktage</strong>Lieferzeit</div>
+<div style="background: #F7F5F3; border-radius: 12px; padding: 12px"><strong style="display: block">immer je 20 kg</strong>Versandkosten</div>
+</div>
+<a href="#" style="font-size: 14px; font-weight: 700; color: #2A1B10">Größere Mengen? Persönliches Angebot anfordern</a>
+</div>
+</section>
+
+<section style="background: #F7F5F3">
+<div style="max-width: 1320px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 64px 32px">
+<h2 style="margin: 0 0 28px; font-size: 32px; font-weight: 900; letter-spacing: -0.8px; line-height: 1.15">Zubereitung unserer Backmischung für Waffelteig: ohne weitere Zutaten</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px">
+<div style="background: #fff; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="width: 40px; height: 40px; border-radius: 999px; background: #2A1B10; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center">1</span><strong style="font-size: 17px">Teig</strong><span style="font-size: 14px; line-height: 1.6; color: #5E4B3E">Ein 1-kg-Päckchen mit 900 ml (Herzwaffel) oder ca. 850 ml Wasser (Belgische Waffel) ca. 2 Minuten auf höchster Stufe verrühren.</span></div>
+<div style="background: #fff; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="width: 40px; height: 40px; border-radius: 999px; background: #2A1B10; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center">2</span><strong style="font-size: 17px">Quellzeit</strong><span style="font-size: 14px; line-height: 1.6; color: #5E4B3E">Für ein optimales Ergebnis den Teig kurz quellen lassen.</span></div>
+<div style="background: #fff; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="width: 40px; height: 40px; border-radius: 999px; background: #2A1B10; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center">3</span><strong style="font-size: 17px">Vorheizen</strong><span style="font-size: 14px; line-height: 1.6; color: #5E4B3E">Waffeleisen auf ca. 180 bis 200 °C vorheizen und großflächig einfetten.</span></div>
+<div style="background: #fff; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="width: 40px; height: 40px; border-radius: 999px; background: #2A1B10; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center">4</span><strong style="font-size: 17px">Backen</strong><span style="font-size: 14px; line-height: 1.6; color: #5E4B3E">Anschließend die Waffeln in ca. 3 bis 4 Minuten goldbraun backen.</span></div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1320px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 64px 32px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 28px; font-weight: 900; letter-spacing: -0.6px">Hygienisch und sicher, ganz ohne Frischei</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #5E4B3E">Der Einsatz von Frischeiern bringt in der Gastronomie oft Herausforderungen bei der Lebensmittelsicherheit mit sich. Unsere Mischungen erfordern nur Wasser. Das vereinfacht und beschleunigt den Prozess und vermeidet das Risiko einer Kreuzkontamination.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #5E4B3E">In praktischen 1-kg-Gebinden wird immer nur das angerührt, was sofort verarbeitet wird. Die übrigen Pakete lagern Sie hygienisch und langfristig.</p>
+</div>
+<div style="display: flex; flex-direction: column; font-size: 15px">
+<h2 style="margin: 0 0 8px; font-size: 28px; font-weight: 900; letter-spacing: -0.6px">Produktdetails</h2>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #ECE7E3"><span style="color: #5E4B3E">Gewicht</span><strong>5 kg</strong></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #ECE7E3"><span style="color: #5E4B3E">Lagerung</span><strong>kühl, dunkel und trocken</strong></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #ECE7E3"><span style="color: #5E4B3E">Mindesthaltbarkeit</span><strong>bis zu 12 Monate</strong></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #ECE7E3"><span style="color: #5E4B3E">Zutaten &amp; Allergene</span><strong>[laut Etikett]</strong></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #ECE7E3"><span style="color: #5E4B3E">Hinweis</span><strong style="text-align: right">Nur zur gewerblichen Weiterverarbeitung</strong></div>
+</div>
+</section>
+
+<section style="max-width: 1320px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 0 32px 80px">
+<h2 style="margin: 0 0 24px; font-size: 28px; font-weight: 900; letter-spacing: -0.6px">Das könnte Ihnen auch gefallen</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px">
+<sc-for list="{{ related }}" as="p" hint-placeholder-count="4">
+<a href="#" style="border: 1px solid #ECE7E3; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<sc-if value="{{ p.im.blabel_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/label.jpg" alt="{{ p.name }}" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block"></sc-if><sc-if value="{{ p.im.bppl_waffle_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/ppl_waffle.jpg" alt="{{ p.name }}" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block"></sc-if><sc-if value="{{ p.im.bbubble_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/bubble.jpg" alt="{{ p.name }}" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block"></sc-if><sc-if value="{{ p.im.bpackshot_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/packshot.jpg" alt="{{ p.name }}" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block"></sc-if><sc-if value="{{ p.im.bcrepes_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/crepes.jpg" alt="{{ p.name }}" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block"></sc-if><sc-if value="{{ p.im.bvegan_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/vegan.jpg" alt="{{ p.name }}" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block"></sc-if><sc-if value="{{ p.im.bpremium_waffeln_jpg }}" hint-placeholder-val="{{ false }}"><img src="assets/premium-waffeln.jpg" alt="{{ p.name }}" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block"></sc-if>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 15px">Backmischung für {{ p.name }}</strong><span style="font-size: 18px; font-weight: 800">{{ p.price }} <span style="font-size: 12px; font-weight: 500; color: #5E4B3E">pro VE</span></span></div>
+</a>
+</sc-for>
+</div>
+</section>
+
+<footer style="margin-top: auto; background: #F7F5F3; border-top: 1px solid #ECE7E3; font-size: 13px; color: #5E4B3E">
+<div style="max-width: 1320px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 28px 32px; display: flex; gap: 24px; flex-wrap: wrap"><strong style="color: #24160C">Best-Back Vertrieb, Essen</strong><span>Impressum</span><span>Datenschutz</span><span>AGB</span><span>Versand &amp; Lieferung</span></div>
+</footer>
+
+</div>
+</template>
+<script src="assets/runtime.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { vat: 'brutto', qty: 3, img: 0 }; }
+  renderVals() {
+    const imk = (u) => { const o = {}; o['b' + u.slice(7).replace(/\W/g, '_')] = true; return o; };
+    const s = this.state, net = s.vat === 'netto', base = 47.99;
+    const f = (g) => { const v = net ? g / 1.07 : g; return v.toFixed(2).replace('.', ',') + ' €'; };
+    const r2 = (x) => Math.round(x * 100) / 100;
+    const T = [[1, 1], [2, 0.91], [4, 0.84], [8, 0.75], [16, 0.73], [20, 0.71]];
+    let ai = 0; T.forEach(([q], i) => { if (s.qty >= q) ai = i; });
+    const unit = r2(base * T[ai][1]); const next = T[ai + 1];
+    const frac = next ? (s.qty - T[ai][0]) / (next[0] - T[ai][0]) : 1;
+    const tiers = T.map(([q, k], i) => {
+      const w = i <= ai ? 100 : (i === ai + 1 ? Math.round(frac * 100) : 0);
+      return {
+        qtyLabel: i === 5 ? 'ab 20 VE' : 'ab ' + q + ' VE',
+        off: k === 1 ? 'Einzelpreis' : '−' + Math.round((1 - k) * 100) + ' %',
+        fill: 'display: block; height: 100%; width: ' + w + '%; background: ' + (i <= ai ? '#2A1B10' : '#ABA39D'),
+        labelStyle: 'font-size: 13px; font-weight: ' + (i === ai ? '800' : '600') + '; color: ' + (i <= ai ? '#24160C' : '#5E4B3E'),
+        offStyle: 'font-size: 13px; font-weight: 700; color: ' + (i === ai ? '#2A1B10' : (i < ai ? '#8A817B' : '#5E4B3E')),
+        pick: () => this.setState({ qty: q })
+      };
+    });
+    const imgs = [['assets/packshot.jpg', 'contain', 'Verpackung'], ['assets/premium-waffeln.jpg', 'cover', 'Serviervorschlag'], ['assets/label.jpg', 'contain', 'Etikett'], ['assets/ppl_waffle.jpg', 'cover', 'Waffeln in der Hand']];
+    const thumbs = imgs.map(([id, fit, label], i) => ({ src: id, im: imk(id), label,
+      style: 'padding: 0; border-radius: 14px; overflow: hidden; cursor: pointer; background: #F5F3F1; border: 2px solid ' + (i === s.img ? '#2A1B10' : 'transparent'),
+      pick: () => this.setState({ img: i }) }));
+    const rel = [['Bubblewaffeln', 'assets/bubble.jpg', 47.99], ['Premium Waffeln', 'assets/premium-waffeln.jpg', 69.59], ['vegane Waffeln', 'assets/vegan.jpg', 38.99], ['Crêpes', 'assets/crepes.jpg', 48.59]];
+    const on = 'border: none; border-radius: 999px; padding: 9px 16px; font: 700 13px Montserrat, sans-serif; background: #ffffff; color: #24160C; box-shadow: 0 1px 3px rgba(36,22,12,0.15); cursor: pointer';
+    const off = 'border: none; border-radius: 999px; padding: 9px 16px; font: 600 13px Montserrat, sans-serif; background: transparent; color: #5E4B3E; cursor: pointer';
+    return {
+      tiers, thumbs, qty: s.qty,
+      mainImg: imgs[s.img][0], mi: imk(imgs[s.img][0]),
+      mainStyle: 'width: 100%; aspect-ratio: 5 / 4; display: block; object-fit: ' + imgs[s.img][1],
+      stageLabel: ai === 0 ? 'Einzelpreis' : 'Ihre Stufe: −' + Math.round((1 - T[ai][1]) * 100) + ' %',
+      unitPrice: f(unit), basePrice: f(base), hasDiscount: ai > 0,
+      kgPrice: f(unit / 5), saving: f(r2((base - unit) * s.qty)),
+      vatLine: net ? 'Nettopreise zzgl. 7 % MwSt., zzgl. Versand' : 'inkl. 7 % MwSt., zzgl. Versand',
+      hasNext: !!next, nextMissing: next ? next[0] - s.qty : 0, nextQty: next ? next[0] : 0,
+      nextOffLabel: next ? '−' + Math.round((1 - next[1]) * 100) + ' %' : '', nextUnit: next ? f(r2(base * next[1])) : '',
+      upgrade: () => next && this.setState({ qty: next[0] }),
+      total: f(r2(unit * s.qty)),
+      related: rel.map(([n, id, g]) => ({ name: n, img: id, im: imk(id), price: f(g) })),
+      inc: () => this.setState({ qty: s.qty + 1 }), dec: () => this.setState({ qty: Math.max(1, s.qty - 1) }),
+      bruttoStyle: net ? off : on, nettoStyle: net ? on : off,
+      setBrutto: () => this.setState({ vat: 'brutto' }), setNetto: () => this.setState({ vat: 'netto' })
+    };
+  }
+}
+window.__mount(Component);
+</script>
+</body>
+</html>
